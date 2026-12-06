@@ -3,6 +3,9 @@
 		"Leather made worth having: rotten flesh smelts into it, leather gear comes apart into scraps and back again, and saddles and horse armor are finally craftable."
 	],
 	"versions": {
+		"2.0.9": [
+			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+		],
 		"2.0.8": [
 			"A mod menu icon: the block of leather lying on its side, spiral end out, a leather tunic and leather scraps in front of it against a clear sky."
 		],
