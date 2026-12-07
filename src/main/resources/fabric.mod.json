@@ -3,7 +3,7 @@
 	"id": "more-leather-justfatlard",
 	"version": "${version}",
 	"name": "More Leather",
-	"description": "A leather economy: leather from rotten flesh, scraps, saddles and horse armor",
+	"description": "Rotten flesh smelts into leather scraps, leather gear breaks down into them, and saddles and horse armor can be crafted",
 	"authors": [
 		"justfatlard"
 	],
