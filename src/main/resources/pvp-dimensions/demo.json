@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Tanner", "disguise": "minecraft:villager" },
     "name": "More Leather",
     "icon": "more-leather-justfatlard:leather_block",
     "about": [
