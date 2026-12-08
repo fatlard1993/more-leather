@@ -3,6 +3,10 @@
 		"Leather made worth having: rotten flesh smelts into leather scraps, leather gear comes apart into them, four scraps make a leather, and saddles and horse armor are finally craftable."
 	],
 	"versions": {
+		"2.0.11": [
+			"The short description says where the leather comes from and what it now makes.",
+			"The overview says rotten flesh smelts into scraps, not leather."
+		],
 		"2.0.10": [
 			"The demo's guide is Tanner as a villager, where npcd is installed."
 		],
