@@ -19,7 +19,6 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -35,6 +34,7 @@ import org.slf4j.LoggerFactory;
 import java.util.Map;
 import java.util.Set;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 public class Main implements ModInitializer {
 	public static final String MOD_ID = "more-leather-justfatlard";
 	private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
@@ -48,7 +48,7 @@ public class Main implements ModInitializer {
 			.setId(LEATHER_BLOCK_KEY)
 			.mapColor(MapColor.COLOR_ORANGE)
 			.strength(0.8f)
-			.sound(SoundType.WOOL)
+			.sound(BlockSoundSets.WOOL)
 	);
 
 	public static final ResourceKey<Item> LEATHER_BLOCK_ITEM_KEY = ResourceKey.create(
