@@ -99,11 +99,12 @@ public class Main implements ModInitializer {
 		Map.entry("zombie", new DropConfig(0, 0, 0, 1, false)),
 		Map.entry("husk", new DropConfig(0, 0, 0, 2, false)),
 		Map.entry("drowned", new DropConfig(0, 0, 0, 1, false)),
+		Map.entry("frostbite", new DropConfig(0, 0, 0, 1, false)),
 		Map.entry("zombie_villager", new DropConfig(0, 0, 0, 1, false))
 	);
 
 	private static final Set<String> ARMOR_WEARING_MOBS = Set.of(
-		"zombie", "husk", "drowned", "zombie_villager", "skeleton", "stray", "wither_skeleton", "piglin", "zombified_piglin"
+		"zombie", "husk", "drowned", "frostbite", "zombie_villager", "skeleton", "stray", "wither_skeleton", "piglin", "zombified_piglin"
 	);
 
 	private record ArmorBonus(Item item, int scraps) {}
