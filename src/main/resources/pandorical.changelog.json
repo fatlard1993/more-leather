@@ -3,6 +3,9 @@
 		"Leather made worth having: rotten flesh smelts into leather scraps, leather gear comes apart into them, four scraps make a leather, and saddles and horse armor are finally craftable."
 	],
 	"versions": {
+		"2.0.12": [
+			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+		],
 		"2.0.11": [
 			"The short description says where the leather comes from and what it now makes.",
 			"The overview says rotten flesh smelts into scraps, not leather."
