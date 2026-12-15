@@ -53,9 +53,9 @@ Animals and undead drop leather and/or leather scraps on death, and fishing junk
 | Cow, Horse, Donkey, Mule, Llama, Trader Llama | vanilla | 1-2 |
 | Mooshroom, Hoglin | vanilla | 2-4 |
 | Ravager | 2-3 | 2-4 |
-| Bat | — | 0-1 |
-| Zombie, Drowned, Frostbite, Zombie Villager | — | 0-1 |
-| Husk | — | 0-2 |
+| Bat | none | 0-1 |
+| Zombie, Drowned, Frostbite, Zombie Villager | none | 0-1 |
+| Husk | none | 0-2 |
 
 A zombie, husk, drowned, frostbite, zombie villager, skeleton, stray, wither skeleton, piglin or zombified piglin wearing leather armour drops extra scraps for each piece worn: helmet 4, chestplate 6, leggings 5, boots 3.
 
