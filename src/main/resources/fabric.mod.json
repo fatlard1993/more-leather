@@ -8,7 +8,8 @@
 		"justfatlard"
 	],
 	"contact": {
-		"sources": "https://github.com/fatlard1993/more-leather"
+		"sources": "https://github.com/fatlard1993/more-leather",
+		"issues": "https://github.com/fatlard1993/more-leather/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/more-leather-justfatlard/icon.png",
