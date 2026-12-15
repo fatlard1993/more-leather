@@ -2,6 +2,7 @@
 	"overview": [
 		"Leather made worth having: rotten flesh smelts into leather scraps, leather gear comes apart into them, four scraps make a leather, and saddles and horse armor are finally craftable."
 	],
+	"group": "Food and farming",
 	"versions": {
 		"2.0.13": [
 			"Frostbites drop leather scraps like the other zombies, and more for leather armour they wear."

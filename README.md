@@ -1,11 +1,11 @@
 # More Leather
 
-A Fabric mod that makes leather more accessible and useful by renaming/reskinning rabbit hide into "Leather Scraps," adding a decorative Block of Leather, and adding a wide set of data-driven recipes for turning leather items into scraps and back.
+Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, four scraps make a leather, and saddles and horse armor can be crafted.
 
-## Features
+## What It Does
 
 ### Renamed Item
-- **Rabbit Hide** → **Leather Scraps** (name and texture overridden for Pandorical clients; see below)
+- **Rabbit Hide** → **Leather Scraps**
 - The vanilla recipe still works: 4 Leather Scraps = 1 Leather
 
 ### Block of Leather
@@ -65,14 +65,16 @@ Rotten flesh cooks down into hide. That is the best idea here and it is invisibl
 
 With [village-quests](https://github.com/fatlard1993/village-quests) installed, a leatherworker teaches the trade in five lessons, in the order somebody would need them: four scraps (what the unit is), four leather got without killing anything (where the trick is said out loud), a book (what is already made of hide), a pair of leather boots unpicked in front of you for twelve scraps (what unpicking costs), and last a full block of leather. Nine leather is past the point where "there is another way to get this" stops being trivia. Graduating leaves you a block of leather to keep.
 
-## Pandorical
+## For server owners
 
-More Leather goes on the server only, and **Pandorical is required there and on every player's client**: the Block of Leather is a new block, and a client without Pandorical has no entry for it. Pandorical is also what renames rabbit hide to Leather Scraps and gives it its new picture.
+### Pandorical
 
-## Development
+More Leather goes on the server only, and **Pandorical is required there and on every player's client**: the Block of Leather is a new block, and a client without Pandorical has no entry for it. Pandorical is also what renames rabbit hide to Leather Scraps and gives it its new picture, so a client without it would still see Rabbit Hide.
+
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
