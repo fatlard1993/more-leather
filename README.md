@@ -4,9 +4,9 @@
 
 Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, four scraps make a leather, and saddles and horse armor can be crafted.
 
-## What It Does
+## What it does
 
-### Renamed Item
+### Renamed item
 - **Rabbit Hide** → **Leather Scraps**
 - The vanilla recipe still works: 4 Leather Scraps = 1 Leather
 
@@ -15,7 +15,7 @@ Rotten flesh cooks down into leather scraps. The thing every player has too much
 - Directional placement like logs
 - Decompresses back to 9 leather
 
-### Deconstruction Recipes
+### Deconstruction recipes
 Break down leather items into scraps (shapeless crafting):
 
 | Item | → Scraps |
@@ -35,14 +35,14 @@ Break down leather items into scraps (shapeless crafting):
 | Saddle | 9 |
 | Harness (all colors) | 6 |
 
-### New Crafting Recipes
+### New crafting recipes
 - **Saddle**: 3 leather + 2 string + 2 iron ingots
 - **Leather Horse Armor**: 7 leather
 
-### Smelting Recipes
+### Smelting recipes
 - **Rotten Flesh** → Leather Scraps (furnace or smoker, 0.1 XP)
 
-### Animal/Mob Leather Drops
+### Animal and mob drops
 Animals and undead drop leather and/or leather scraps on death, and fishing junk turns up 1-2 scraps half the time.
 
 | Animal | Leather | Scraps |
@@ -61,17 +61,17 @@ Animals and undead drop leather and/or leather scraps on death, and fishing junk
 
 A zombie, husk, drowned, frostbite, zombie villager, skeleton, stray, wither skeleton, piglin or zombified piglin wearing leather armour drops extra scraps for each piece worn: helmet 4, chestplate 6, leggings 5, boots 3.
 
-## Learning It
+## Learning it
 
-Rotten flesh cooks down into hide. That is the best idea here and it is invisible: a furnace gives no hint what it will accept, and the thing every player has too much of is the last thing anyone would think to put in one.
+Rotten flesh cooks down into hide. That is the best idea here and it is invisible: a furnace gives no hint what it will accept.
 
-With [village-quests](https://github.com/fatlard1993/village-quests) installed, a leatherworker teaches the trade in five lessons, in the order somebody would need them: four scraps (what the unit is), four leather got without killing anything (where the trick is said out loud), a book (what is already made of hide), a pair of leather boots unpicked in front of you for twelve scraps (what unpicking costs), and last a full block of leather. Nine leather is past the point where "there is another way to get this" stops being trivia. Graduating leaves you a block of leather to keep.
+With [Village Quests](https://github.com/fatlard1993/village-quests) installed, a leatherworker teaches the trade in five lessons, in the order somebody would need them: four scraps, four leather got without killing anything, a book, a pair of leather boots unpicked in front of you for twelve scraps, and last a full block of leather. Graduating leaves you a block of leather to keep.
 
 ## For server owners
 
 ### Pandorical
 
-More Leather goes on the server only, and **Pandorical is required there and on every player's client**: the Block of Leather is a new block, and a client without Pandorical has no entry for it. Pandorical is also what renames rabbit hide to Leather Scraps and gives it its new picture, so a client without it would still see Rabbit Hide.
+More Leather goes on the server only, with [Fabric API](https://modrinth.com/mod/fabric-api), and **[Pandorical](https://github.com/fatlard1993/pandorical) is required there and on every player's client**: the Block of Leather is a new block, and a client without Pandorical has no entry for it. Pandorical is also what renames rabbit hide to Leather Scraps and gives it its new picture, so a client without it would still see Rabbit Hide.
 
 ### Development
 
