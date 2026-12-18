@@ -12,56 +12,17 @@ Rotten flesh cooks down into leather scraps. The thing every player has too much
 - **Rabbit Hide** → **Leather Scraps**
 - The vanilla recipe still works: 4 Leather Scraps = 1 Leather
 
-### Block of Leather
-- Craft 9 leather into a decorative **Block of Leather** (leather roll)
-- Directional placement like logs
-- Decompresses back to 9 leather
+### And the rest
 
-### Deconstruction recipes
-Break down leather items into scraps (shapeless crafting):
+- **Rotten Flesh** smelts into Leather Scraps, in a furnace or a smoker.
+- **Leather gear comes apart into scraps** in the crafting grid, and so do books, item frames, bundles, saddles and harnesses.
+- **Saddles and leather horse armor** can be crafted, and 9 leather make a decorative **Block of Leather**.
+- **Animals and undead drop leather and scraps** on death.
 
-| Item | → Scraps |
-|------|----------|
-| Leather Helmet | 15 |
-| Leather Chestplate | 24 |
-| Leather Leggings | 21 |
-| Leather Boots | 12 |
-| Leather Horse Armor | 21 |
-| Leather | 4 |
-| Book | 3 |
-| Item Frame | 3 |
-| Glow Item Frame | 3 |
-| Book and Quill | 3 |
-| Written Book | 3 |
-| Bundle | 3 |
-| Saddle | 9 |
-| Harness (all colors) | 6 |
+## Learn more
 
-### New crafting recipes
-- **Saddle**: 3 leather + 2 string + 2 iron ingots
-- **Leather Horse Armor**: 7 leather
-
-### Smelting recipes
-- **Rotten Flesh** → Leather Scraps (furnace or smoker, 0.1 XP)
-
-### Animal and mob drops
-Animals and undead drop leather and/or leather scraps on death, and fishing junk turns up 1-2 scraps half the time.
-
-| Animal | Leather | Scraps |
-|--------|---------|--------|
-| Cat, Ocelot, Fox, Wolf | 0-1 | 0-2 |
-| Pig, Sheep, Goat | 0-1 | 1-3 |
-| Strider | 0-1 | 1-2 |
-| Polar Bear, Panda, Sniffer | 1-2 | 1-3 |
-| Camel | 1-2 | 1-2 |
-| Cow, Horse, Donkey, Mule, Llama, Trader Llama | vanilla | 1-2 |
-| Mooshroom, Hoglin | vanilla | 2-4 |
-| Ravager | 2-3 | 2-4 |
-| Bat | none | 0-1 |
-| Zombie, Drowned, Frostbite, Zombie Villager | none | 0-1 |
-| Husk | none | 0-2 |
-
-A zombie, husk, drowned, frostbite, zombie villager, skeleton, stray, wither skeleton, piglin or zombified piglin wearing leather armour drops extra scraps for each piece worn: helmet 4, chestplate 6, leggings 5, boots 3.
+- [Recipes](docs/recipes.md): the Block of Leather, every deconstruction recipe and how many scraps each gives, the saddle and horse armor, and smelting.
+- [Animal and mob drops](docs/drops.md): what each animal and undead mob drops, and the extra scraps from leather armour worn.
 
 ## Learning it
 
