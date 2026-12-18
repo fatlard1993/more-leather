@@ -4,6 +4,8 @@
 
 Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, four scraps make a leather, and saddles and horse armor can be crafted.
 
+![A furnace screen cooking a stack of rotten flesh into leather scraps, with a hotbar of rotten flesh, scraps, leather, a block of leather, a saddle, leather horse armor, a chestplate and boots](screenshots/furnace.jpg)
+
 ## What it does
 
 ### Renamed item
