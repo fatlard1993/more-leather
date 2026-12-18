@@ -1,5 +1,7 @@
 # More Leather
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/more-leather"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, four scraps make a leather, and saddles and horse armor can be crafted.
 
 ## What It Does
