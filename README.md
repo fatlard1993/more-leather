@@ -2,7 +2,7 @@
 
 <a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/more-leather"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
-Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, four scraps make a leather, and saddles and horse armor can be crafted.
+Rotten flesh cooks down into leather scraps. The thing every player has too much of is the last thing anyone thinks to put in a furnace. Leather gear comes apart into scraps, and four scraps make a leather.
 
 ![A furnace screen cooking a stack of rotten flesh into leather scraps, with a hotbar of rotten flesh, scraps, leather, a block of leather, a saddle, leather horse armor, a chestplate and boots](screenshots/furnace.jpg)
 
@@ -16,12 +16,12 @@ Rotten flesh cooks down into leather scraps. The thing every player has too much
 
 - **Rotten Flesh** smelts into Leather Scraps, in a furnace or a smoker.
 - **Leather gear comes apart into scraps** in the crafting grid, and so do books, item frames, bundles, saddles and harnesses.
-- **Saddles and leather horse armor** can be crafted, and 9 leather make a decorative **Block of Leather**.
+- **A Block of Leather**, from 9 leather, to build with. Saddles and leather horse armor craft as the game's own recipes have them, and by a second pattern each here.
 - **Animals and undead drop leather and scraps** on death.
 
 ## Learn more
 
-- [Recipes](docs/recipes.md): the Block of Leather, every deconstruction recipe and how many scraps each gives, the saddle and horse armor, and smelting.
+- [Recipes](docs/recipes.md): the Block of Leather, every deconstruction recipe and how many scraps each gives, the second saddle and horse armor patterns, and smelting.
 - [Animal and mob drops](docs/drops.md): what each animal and undead mob drops, and the extra scraps from leather armour worn.
 
 ## Learning it

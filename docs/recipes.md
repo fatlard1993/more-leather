@@ -25,8 +25,9 @@ Break down leather items into scraps (shapeless crafting):
 | Saddle | 9 |
 | Harness (all colors) | 6 |
 
-### New crafting recipes
-- **Saddle**: 3 leather + 2 string + 2 iron ingots
+### Second patterns
+The game crafts both of these itself; these are another way to lay them out.
+- **Saddle**: 3 leather + 2 string + 2 iron ingots (the game's own takes 3 leather and 1 iron ingot)
 - **Leather Horse Armor**: 7 leather
 
 ### Smelting recipes
