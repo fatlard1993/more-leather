@@ -18,6 +18,7 @@ Rotten flesh cooks down into leather scraps. The thing every player has too much
 - **Leather gear comes apart into scraps** in the crafting grid, and so do books, item frames, bundles, saddles and harnesses.
 - **A Block of Leather**, from 9 leather, to build with. Saddles and leather horse armor craft as the game's own recipes have them, and by a second pattern each here.
 - **Animals and undead drop leather and scraps** on death.
+- **In [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions)'s Guess who**, the Block of Leather can be drawn as one of the suspects.
 
 ## Learn more
 
