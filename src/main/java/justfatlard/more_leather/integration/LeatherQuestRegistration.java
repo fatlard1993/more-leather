@@ -61,20 +61,21 @@ public final class LeatherQuestRegistration {
 			lessons(),
 			new LessonApi.Openings(
 				LessonApi.lines(
-					"{former} is gone. They had you part-way through the trade and I would rather it did not stop there. ",
-					"You were learning off {former}. I would not have said a word while they were working. Now: ",
-					"*clears a space on the bench* {former}'s student. I know about where they left you. "),
+					"{former} has died, and I'm sorry. They were teaching you leatherwork, and I can teach you the rest. ",
+					"I know {former} was teaching you leatherwork. I can carry on now that they've died. ",
+					"You were {former}'s student. I'll start from where they stopped. "),
 				LessonApi.lines(
-					"Bench is free when you want the next one.",
-					"*not looking up from the stitching* There's another when you've time.",
-					"Next one's ready. It keeps. Hide always does, that's rather the point."),
+					"I've got your next leather lesson ready. Ask me for work when you want it.",
+					"I can teach you something else about leather. Ask me for work when you're ready.",
+					"There's another leather lesson for you. Ask me for work whenever you like."),
 				LessonApi.lines(
-					"{former} is gone. Their awl is still on the bench where they set it down.",
-					"You'll have heard about {former}. They were teaching you what the stuff is worth, weren't they."),
+					"{former} has died. They were teaching you leatherwork, weren't they? I can teach you the rest if you ask "
+						+ "me for work.",
+					"I heard about {former}. I'm a leatherworker too, so ask me for work if you want to finish your lessons."),
 				LessonApi.lines(
-					"*glances at your pack* You keep scraps loose and leather stacked. Somebody taught you that.",
-					"You've not thrown a rotten scrap of anything away in front of me yet. That's a trained habit.",
-					"{mentor} taught you, didn't they. They always start people on what the unit is.")),
+					"You know where to find leather without hurting a cow! Somebody taught you well.",
+					"I hear you keep your rotten flesh now, and turn it into leather. That's clever.",
+					"{mentor} taught you leatherwork, didn't they? They're a good teacher.")),
 			new LessonApi.Hooks() {
 				@Override
 				public void onLesson(ServerPlayer player, ServerLevel world, int beat, LessonApi.Teacher teacher) {
@@ -87,11 +88,11 @@ public final class LeatherQuestRegistration {
 
 				@Override
 				public void onGraduate(ServerPlayer player, ServerLevel world, LessonApi.Teacher teacher) {
-					teacher.says("Keep the block. You made it out of things people bury.");
+					teacher.says("You can have your leather block back. You've earned it!");
 					Item block = leatherBlock();
 					if (block != null) teacher.give(new ItemStack(block));
-					teacher.laterInTheVillage("There is a smell of the smoker going at odd hours near "
-						+ teacher.name() + "'s place, and nobody in the village has lost a cow.", 0);
+					teacher.laterInTheVillage("I heard you finished all the leather lessons with "
+						+ teacher.name() + ". Now you can make leather out of rotten flesh!", 0);
 				}
 			}));
 	}
@@ -99,61 +100,55 @@ public final class LeatherQuestRegistration {
 	private static List<LessonApi.Lesson> lessons() {
 		return List.of(
 			new LessonApi.Lesson(
-				"Before anything else: bring me four scraps. Rabbits, if you must, though I will show you better shortly. Four. Not three, "
-					+ "not a whole hide. Four scraps, so you have them in your hand while I tell you what they are.",
-				"bring {name} four leather scraps",
-				"Four scraps make a leather. A leather makes four scraps. Exactly.",
-				"*lines them up on the bench* There. Four of these is one leather, and one leather comes apart into four of these again. "
-					+ "Exactly four, both directions, nothing lost either way. Leather is not the unit. This is. Leather is just four of "
-					+ "them tied up so they stack better.",
-				"Which means you are never stuck. Too many scraps and not enough leather, or the other way about. Either is a moment's "
-					+ "work at a bench. Nobody ever thinks to go backwards.",
+				"Would you bring me 4 leather scraps? You get them from rabbits, or by putting a piece of leather on a "
+					+ "crafting table. I'll show you what they're for.",
+				"bring {name} 4 leather scraps. Rabbits drop them, and 1 leather makes 4",
+				"Thank you! That's 4 scraps.",
+				"4 scraps make 1 leather, and 1 leather makes 4 scraps. You can go back and forth on a crafting table and "
+					+ "never lose any.",
+				"So if you have scraps and need leather, or leather and need scraps, you can always make one into the other.",
 				SCRAP, atLeast(SCRAP, 4), 6),
 
 			new LessonApi.Lesson(
-				"Now the better way I mentioned. Four leather this time, and I want you to get them without troubling a single cow. "
-					+ "I will not tell you how. You have the answer in your pack already and have been throwing it away for months.",
-				"bring {name} four leather, without killing anything for it",
-				"Rotten flesh. In a furnace. It comes out as hide. It always has.",
-				"*takes them* Rotten flesh. That is the answer. Put it in a furnace or a smoker like it were a joint of meat and it comes "
-					+ "out hide. It has always done that, and nothing in the world would ever tell you so. A furnace gives no hint what "
-					+ "it will take.",
-				"And you have too much of it. Everyone does. It is the one thing nobody carries home and the only thing here that is "
-					+ "genuinely without limit. The dark makes more of it every night whether you turn up or not.",
+				"Now would you bring me 4 leather? You don't need to hurt a cow for it. Cook some rotten flesh in a furnace or "
+					+ "a smoker and it turns into leather scraps, and 4 scraps make 1 leather.",
+				"bring {name} 4 leather. Rotten flesh cooked in a furnace makes leather scraps",
+				"Thank you! That's 4 leather.",
+				"A furnace turns rotten flesh into leather scraps, and a smoker does it faster. Most people throw rotten flesh "
+					+ "away because they don't know that.",
+				"Zombies drop rotten flesh, and there are more of them every night, so you'll never run out.",
 				Items.LEATHER, atLeast(Items.LEATHER, 4), 6),
 
 			new LessonApi.Lesson(
-				"A book. One book, any book. Off a shelf, out of a chest, off a librarian, I do not care where. Bring it here and do not "
-					+ "read it on the way.",
+				"Would you bring me a book? Any plain book will do. You can make one, buy one from a librarian, or find one in "
+					+ "a chest.",
 				"bring {name} a book",
-				"That's three scraps in your hand. A book is mostly hide.",
-				"*taps the cover* What do you think that is? Hide. A book is paper and a wrap of hide, and it comes apart into three "
-					+ "scraps at a bench like anything else.",
-				"So a librarian's shelf is a herd, and so is every chest in every ruin you have ever emptied and left the books in. Item "
-					+ "frames, the same. Bundles, the same. People walk past leather every day because it has been made into something.",
+				"Thank you! Let me show you what's in it.",
+				"A book has leather in it. If you put one on a crafting table, you get 3 leather scraps back.",
+				"Item frames and bundles have leather in them too, and you can take them apart the same way. So when you find "
+					+ "old books in a chest, take them home with you.",
 				Items.BOOK, stack -> stack.is(Items.BOOK), 8),
 
 			new LessonApi.Lesson(
-				"Bring me a pair of leather boots. Made, bought, looted, I do not mind which. I am going to take them apart in front of "
-					+ "you, and you are going to watch the count.",
+				"Would you bring me a pair of leather boots? It doesn't matter if you make them, buy them or find them. I'll "
+					+ "take them apart and show you how much leather comes out.",
 				"bring {name} a pair of leather boots",
-				"Four leather in. Twelve scraps back. Three quarters. Always three quarters.",
-				"*unpicks them without hurrying, counts the pile* Twelve. Boots cost four leather to make, which is sixteen scraps, and "
-					+ "they give back twelve. Three quarters. Now. The helmet is three quarters. The chestplate is three quarters. The "
-					+ "leggings, the horse armour, the saddle, the book, the frame. Every one of them, three quarters.",
-				"So never make a thing to store hide in. You pay a quarter for the privilege. But a pair of boots you found in a chest "
-					+ "cost you nothing at all, and three quarters of nothing is still twelve scraps. Strip the ruins. Leave the cows.",
+				"Thank you! Here are 12 scraps from those boots.",
+				"The boots took 4 leather to make, which is 16 scraps, and I got 12 back. You always get three quarters back, "
+					+ "from boots, helmets, saddles, books and anything else made of leather.",
+				"So don't make things out of leather just to take them apart again, because you lose a quarter. But if you "
+					+ "find leather armor in a chest, all the scraps you get from it are free.",
 				Items.LEATHER_BOOTS, stack -> stack.is(Items.LEATHER_BOOTS), 8),
 
 			new LessonApi.Lesson(
-				"Last thing. A full block of leather. Nine, pressed together. And I will know if you bought it. By now you should be "
-					+ "able to make nine without going near a living animal, and that is the only reason I am asking for nine.",
-				"bring {name} a block of leather",
-				"Nine in, nine out. The press is the one thing that costs you nothing.",
-				"*sets it on the shelf, satisfied* Nine leather in and nine leather out again whenever you want them. The press is the "
-					+ "one thing in this trade that takes no cut at all. Everything else you now know rounds down. This does not.",
-				"And you got there off flesh nobody wanted and books nobody read. That is the whole trade. Not making hide out of "
-					+ "nothing. Noticing it was already hide.",
+				"This is the last lesson. Would you bring me a block of leather? It takes 9 leather, and you can get all of it "
+					+ "from rotten flesh and old books.",
+				"bring {name} a block of leather. 9 leather makes one",
+				"Thank you! That's a fine block.",
+				"9 leather makes a block, and a block turns back into 9 leather, so you don't lose any. It's the best way to "
+					+ "store a lot of it.",
+				"You know everything I know about leather now. Cook your rotten flesh, take apart what you find, and you'll "
+					+ "always have plenty.",
 				null, stack -> {
 					Item block = leatherBlock();
 					return block != null && stack.is(block);
