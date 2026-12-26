@@ -4,6 +4,9 @@
 	],
 	"group": "Food and farming",
 	"versions": {
+		"2.0.19": [
+			"The leatherworker's lessons tell you where to get leather, in plain words."
+		],
 		"2.0.13": [
 			"Frostbites drop leather scraps like the other zombies, and more for leather armour they wear."
 		],
