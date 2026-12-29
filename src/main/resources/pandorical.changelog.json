@@ -4,6 +4,9 @@
 	],
 	"group": "Food and farming",
 	"versions": {
+		"2.0.20": [
+			"Only an empty bundle comes apart into scraps, and one of any color does."
+		],
 		"2.0.19": [
 			"The leatherworker's lessons tell you where to get leather, in plain words."
 		],
