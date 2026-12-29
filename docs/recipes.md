@@ -21,7 +21,7 @@ Break down leather items into scraps (shapeless crafting):
 | Glow Item Frame | 3 |
 | Book and Quill | 3 |
 | Written Book | 3 |
-| Bundle | 3 |
+| Bundle, empty (all colors) | 3 |
 | Saddle | 9 |
 | Harness (all colors) | 6 |
 

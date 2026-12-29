@@ -1,7 +1,13 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "minecraft:bundle"
+    {
+      "fabric:type": "fabric:components",
+      "base": "#minecraft:bundles",
+      "components": {
+        "minecraft:bundle_contents": []
+      }
+    }
   ],
   "result": {
     "id": "minecraft:rabbit_hide",

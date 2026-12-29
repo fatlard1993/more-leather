@@ -10,6 +10,7 @@
 		"fabric-client-gametest": [
 			"justfatlard.more_leather.gametest.SmokeTest",
 			"justfatlard.more_leather.gametest.FrostbitesDropScraps",
+			"justfatlard.more_leather.gametest.OnlyEmptyBundles",
 			"justfatlard.more_leather.gametest.Showcase"
 		]
 	},
